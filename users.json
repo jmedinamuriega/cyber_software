@@ -1,0 +1,10 @@
+{
+  "users": [
+    {
+      "email": "dont@hackme.com",
+      "password": "youarenotsuposedtoseeit",
+      "phone": "099999999999",
+      "address": "not my house"
+    }
+  ]
+}

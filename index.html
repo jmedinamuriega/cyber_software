@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>Fresh Cut Landscapers</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="sale-banner">
+            <p>SIGN-UP TODAY AND GET 20% OFF FOR 3 MONTHS</p>
+        </div>
+
+        <!-- NAV BAR -->
+        <nav class="navbar">
+            <img src="images/logo.jpg" alt="logo">
+            <h3>Fresh Cut Landscapers</h3>
+
+            <ul class="nav-links">
+                <li><a href="#">Home</a></li>
+                <li><a href="#about">Why Us</a></li>
+                <li><a href="#register">Register</a></li>
+                <li><a href="#login">Login</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <div class="home-banner">
+        <h2>Get the Yard you've always wanted</h2>
+        <img src="images/multi-zone-backyard-salt-lake-city-1536x1536.png" alt="">
+    </div>
+
+    <div class="signup">
+        <h3>GET 20% OFF YOUR FIRST 3 MONTHS</h3>
+        <br>
+        <input type="email" placeholder="Your Email" />
+        <button>SIGN-UP</button>
+        <br>
+    </div>
+
+    <!-- AUTHENTICATION COMPONENTS -->
+    <div class="auth-wrapper">
+
+        <!-- REGISTER COMPONENT -->
+        <section id="register" class="auth-card">
+            <h2>Register</h2>
+
+            <input type="email" id="reg-email" placeholder="Email">
+            <input type="password" id="reg-password" placeholder="Password">
+            <input type="text" id="reg-phone" placeholder="Phone">
+            <input type="text" id="reg-address" placeholder="Address">
+
+            <button class="primary-btn" onclick="registerUser()">Create Account</button>
+        </section>
+
+        <!-- LOGIN COMPONENT -->
+        <section id="login" class="auth-card">
+            <h2>Login</h2>
+
+            <input type="email" id="login-email" placeholder="Email">
+            <input type="password" id="login-password" placeholder="Password">
+
+            <button class="primary-btn" onclick="loginUser()">Login</button>
+
+            <p id="auth-message"></p>
+        </section>
+    </div>
+
+
+    <!-- ABOUT -->
+    <div id="about" class="about">
+        <h2>Why use Us?</h2>
+        <h3>We always show up, on time, Guaranteed!</h3>
+        <h3>Over 30 years of Experience</h3>
+        <h3>Licensed, bonded, insured contractor for design & installation</h3>
+        <h3>Licensed irrigation experts</h3>
+        <h3>Certified Arborists, tree experts</h3>
+        <h3>Top rated landscapers in the state</h3>
+        <button>Get a Quote</button>
+    </div>
+
+    <footer class="footer">
+        <div class="contact-info">
+            <p>Contact Us: (555) 123-4567</p>
+            <p>Email: info@freshcutlandscapers.com</p>
+            <p>123 Greenway Blvd, Chandler, AZ</p>
+        </div>
+    </footer>
+
+    <script src="auth.js"></script>
+</body>
+</html>

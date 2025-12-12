@@ -1,0 +1,164 @@
+/* GENERAL RESET */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* SALE BANNER */
+.sale-banner {
+    background-color: #cfff33;
+    padding: 10px;
+    text-align: center;
+    font-weight: bold;
+}
+
+/* NAV BAR */
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem 2rem;
+    background: #fff;
+    border-bottom: 2px solid #eee;
+}
+
+.navbar img {
+    height: 50px;
+    border-radius: 8px;
+}
+
+.navbar h3 {
+    margin: 0 1rem;
+    font-size: 1.4rem;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 1.5rem;
+}
+
+.nav-links li a {
+    text-decoration: none;
+    font-weight: bold;
+    color: #333;
+    transition: 0.2s;
+}
+
+.nav-links li a:hover {
+    color: #f89b00;
+}
+
+/* HOME BANNER */
+.home-banner {
+    text-align: center;
+    padding: 2rem;
+}
+
+.home-banner img {
+    width: 90%;
+    max-width: 800px;
+    border-radius: 20px;
+    margin-top: 1rem;
+}
+
+/* SIGNUP BANNER */
+.signup {
+    text-align: center;
+    padding: 2rem 1rem;
+}
+
+.signup input {
+    padding: 10px 15px;
+    border-radius: 30px;
+    border: 2px solid #cfff33;
+    width: 260px;
+    margin-bottom: 10px;
+}
+
+.signup button {
+    padding: 10px 18px;
+    border-radius: 30px;
+    background-color: #f89b00;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+/* AUTH WRAPPER (Container for Login & Register) */
+.auth-wrapper {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    padding: 3rem 1rem;
+    flex-wrap: wrap;
+}
+
+/* AUTH CARDS */
+.auth-card {
+    background: #fff;
+    width: 100%;
+    max-width: 420px;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+    box-sizing: border-box;
+}
+
+.auth-card h2 {
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+/* INPUTS */
+.auth-card input {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    margin: 0.8rem 0;
+    border-radius: 40px;
+    border: 2px solid #cfff33;
+}
+
+/* BUTTON */
+.primary-btn {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    border: none;
+    background-color: #f89b00;
+    color: white;
+    border-radius: 40px;
+    font-size: 1rem;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.primary-btn:hover {
+    opacity: 0.9;
+}
+
+/* ABOUT SECTION */
+.about {
+    text-align: center;
+    padding: 3rem 1rem;
+}
+
+.about button {
+    padding: 12px 20px;
+    margin-top: 1rem;
+    background-color: #f89b00;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+}
+
+/* FOOTER */
+.footer {
+    background-color: #333;
+    color: white;
+    padding: 2rem;
+    text-align: center;
+}
